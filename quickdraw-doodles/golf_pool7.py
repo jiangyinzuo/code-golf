@@ -1,0 +1,1 @@
+from numpy import*;p=argmin([*b"anEI11uRR p+)uu)iph)d) iRi /9ZLiP 9.  v Xr^QU>UDN"]**c_[13:23]@X.reshape(7,4,7,4).sum((1,3)).flat)

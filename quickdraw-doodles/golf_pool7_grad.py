@@ -1,0 +1,1 @@
+from numpy import*;d=gradient;p=argmin([*b"=#1Ol>CiPb  Pu0     d.P  iP). P  gbBz K  od[9U9iJ(5=IIEJ3:&KsWLd2b|v2$WxQ1U^W)%00/%aL'R0xAyCBU>U8!0ai7(a(aRJmvaq 0!d#BZs jRjY99sXiXsBGv8LbsrCSLlLxG"]**c_[13:23]@r_[X.reshape(7,4,7,4).sum((1,3)).flat,abs(d(X)).reshape(2,7,4,7,4).sum((2,4)).flat])
